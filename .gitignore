@@ -1,0 +1,32 @@
+# 1. File huong dan & so tay giu lai tren may ca nhan (khong day len GitHub)
+Hướng Dẫn Thực Hiện Đồ Án Nhóm.docx
+huong_dan_quy_trinh_3_dot.md
+huong_dan_wamp_va_gitignore.md
+
+# 2. File tam khi dang mo Word / Excel
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# 3. File rac he dieu hanh & cau hinh IDE ca nhan
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 4. Anh upload phat sinh khi test (giu lai .htaccess va 4 anh mau demo)
+uploads/*
+!uploads/.htaccess
+!uploads/listings/
+uploads/listings/*
+!uploads/listings/sample_1.jpg
+!uploads/listings/sample_2.jpg
+!uploads/listings/sample_3.jpg
+!uploads/listings/sample_4.jpg
+!uploads/kyc/
+uploads/kyc/*
+!uploads/kyc/.gitkeep
+!uploads/reviews/
+uploads/reviews/*
+!uploads/reviews/.gitkeep
